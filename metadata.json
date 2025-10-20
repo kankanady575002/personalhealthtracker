@@ -1,0 +1,5 @@
+{
+  "name": "HealthTracker",
+  "description": "Personal Health Tracker with Dashboard, Health Records, Medications, and Appointments",
+  "requestFramePermissions": []
+}
